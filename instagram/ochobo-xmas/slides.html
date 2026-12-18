@@ -107,16 +107,17 @@ body { background: #333; font-family: "Sans", sans-serif; }
 .s4 .note { bottom: 64px; left: 64px; font-size: 30px; }
 
 /* 05 ぐるぐる */
-.s5 { background: radial-gradient(circle at 50% 42%, #9E1420 0%, var(--deep) 45%, #3A070B 100%); }
-.s5 .label { top: 190px; left: 0; right: 0; text-align: center; font-size: 44px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; }
-.s5 .name { top: 260px; left: 0; right: 0; text-align: center; font-size: 104px; }
-.s5 svg { position: absolute; top: 420px; left: 290px; }
-.s5 .big { top: 520px; left: 0; right: 0; text-align: center; font-family: "Sans"; font-weight: 900; font-size: 230px; line-height: 1; color: var(--cream); text-shadow: 0 8px 30px rgba(0,0,0,.5); }
-.s5 .big small { font-size: 110px; }
-.s5 .spec { top: 790px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 700; }
-.s5 .price { top: 900px; left: 0; right: 0; text-align: center; font-size: 110px; font-weight: 900; color: var(--gold-l); }
-.s5 .price small { font-size: 52px; }
-.s5 .tip { top: 1080px; left: 140px; right: 140px; text-align: center; font-size: 40px; font-weight: 700; border-top: 2px solid var(--gold); padding-top: 34px; }
+.s5 { background: radial-gradient(circle at 50% 80%, #9E1420 0%, var(--deep) 50%, #3A070B 100%); }
+.s5 .photo { top: 0; left: 0; width: 1080px; height: 700px; background: url(assets/gurugru.jpg) center/cover; }
+.s5 .fade { top: 520px; left: 0; width: 1080px; height: 180px; background: linear-gradient(180deg, rgba(122,12,20,0), #861019); }
+.s5 .img { top: 650px; right: 40px; font-size: 22px; color: rgba(255,246,230,.75); }
+.s5 .label { top: 700px; left: 0; right: 0; text-align: center; font-size: 40px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; }
+.s5 .name { top: 760px; left: 0; right: 0; text-align: center; font-size: 96px; }
+.s5 .spec { top: 900px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 800; }
+.s5 .spec b { font-size: 84px; color: var(--cream); }
+.s5 .price { top: 1000px; left: 0; right: 0; text-align: center; font-size: 100px; font-weight: 900; color: var(--gold-l); }
+.s5 .price small { font-size: 48px; }
+.s5 .tip { top: 1150px; left: 160px; right: 160px; text-align: center; font-size: 34px; font-weight: 700; border-top: 2px solid var(--gold); padding-top: 22px; line-height: 1.5; }
 
 /* 06 ドリンク */
 .s6 .bg { background-image: url(assets/night_v2.jpg); filter: blur(14px) brightness(.35); transform: scale(1.1); }
@@ -226,15 +227,14 @@ body { background: #333; font-family: "Sans", sans-serif; }
 
 <!-- 05 ぐるぐるソーセージ -->
 <section class="slide s5" id="s5">
-  <span class="snow" style="top:120px;left:90px">❄</span>
-  <span class="snow" style="top:1150px;right:110px">❄</span>
-  <span class="snow" style="top:700px;left:60px;font-size:28px">❄</span>
+  <div class="abs photo"></div>
+  <div class="abs fade"></div>
   <div class="band">光のマルシェ 10番</div>
   <div class="page">05 / 09</div>
+  <div class="abs img">※写真はイメージです</div>
   <div class="abs label">BIGサイズ！</div>
   <div class="abs mincho name">ぐるぐるソーセージ</div>
-  <div class="abs big">60<small>cm</small></div>
-  <div class="abs spec">長さ60cm ・ 150g</div>
+  <div class="abs spec">長さ <b>60</b>cm ・ 150g</div>
   <div class="abs price">1,500<small>円</small></div>
   <div class="abs tip">ひとりで食べるより、<br>2人でちぎって分けるのがちょうどいい。</div>
   <div class="next">NEXT →</div>
