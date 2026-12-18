@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Mincho"; src: url("fonts/ShipporiB1-XB.ttf"); font-weight: 800; }
+@font-face { font-family: "Sans"; src: url("fonts/NotoSansJP.ttf"); font-weight: 100 900; }
+@font-face { font-family: "Serif"; src: url("fonts/PlayfairItalic.ttf"); font-style: italic; font-weight: 400 900; }
+
+:root {
+  --red: #B3121F;
+  --deep: #7A0C14;
+  --night: #15100D;
+  --gold: #D9AE57;
+  --gold-l: #F2D58E;
+  --cream: #FFF6E6;
+  --green: #1F5A3A;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #333; font-family: "Sans", sans-serif; }
+.slide {
+  width: 1080px; height: 1350px; position: relative; overflow: hidden;
+  color: var(--cream); background: var(--night); margin: 0 0 40px;
+}
+.bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.shade { position: absolute; inset: 0; }
+.abs { position: absolute; }
+.en { font-family: "Serif"; font-style: italic; font-weight: 600; color: var(--gold-l); letter-spacing: .02em; }
+.mincho { font-family: "Mincho"; font-weight: 800; }
+.gold { color: var(--gold-l); }
+
+/* 共通パーツ */
+.band {
+  position: absolute; top: 56px; left: 64px;
+  background: var(--red); color: var(--cream);
+  font-size: 26px; font-weight: 700; letter-spacing: .08em;
+  padding: 10px 24px; border: 2px solid var(--gold);
+}
+.page {
+  position: absolute; top: 60px; right: 64px;
+  font-family: "Serif"; font-style: italic; font-size: 34px; color: var(--gold-l);
+}
+.next {
+  position: absolute; right: 64px; bottom: 56px;
+  background: var(--gold); color: var(--deep);
+  font-weight: 900; font-size: 24px; letter-spacing: .12em;
+  padding: 12px 26px; border-radius: 40px;
+}
+.snow { position: absolute; color: rgba(255,255,255,.55); font-size: 40px; }
+
+/* 01 表紙 */
+.s1 .shade { background: linear-gradient(180deg, rgba(10,6,4,.55) 0%, rgba(10,6,4,0) 22%, rgba(10,6,4,0) 52%, rgba(20,6,6,.92) 76%, rgba(20,6,6,.98) 100%); }
+.s1 .top { top: 64px; left: 0; right: 0; text-align: center; font-size: 46px; }
+.s1 .badge {
+  top: 150px; right: 64px; width: 190px; height: 190px; border-radius: 50%;
+  background: var(--gold); color: var(--deep); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; font-weight: 900; line-height: 1.05;
+  box-shadow: 0 8px 30px rgba(0,0,0,.45); transform: rotate(8deg);
+}
+.s1 .badge b { font-size: 60px; font-family: "Sans"; }
+.s1 .badge span { font-size: 30px; }
+.s1 .tag {
+  top: 160px; left: 64px; background: var(--red); border: 3px solid var(--gold);
+  font-size: 34px; font-weight: 900; padding: 10px 22px; letter-spacing: .1em;
+}
+.s1 .t1 { left: 0; right: 0; bottom: 330px; text-align: center; font-size: 72px; }
+.s1 .t2 { left: 0; right: 0; bottom: 170px; text-align: center; font-size: 132px; color: var(--gold-l); text-shadow: 0 6px 24px rgba(0,0,0,.6); }
+.s1 .catch { left: 0; right: 0; bottom: 84px; text-align: center; font-size: 36px; font-weight: 700; letter-spacing: .12em; }
+.s1 .line { left: 330px; right: 330px; bottom: 150px; height: 3px; background: var(--gold); }
+
+/* 02 共感 */
+.s2 .bg { filter: blur(10px) brightness(.45); transform: scale(1.1); }
+.s2 .q { top: 300px; left: 80px; right: 80px; font-size: 92px; line-height: 1.3; }
+.s2 .sub { top: 590px; left: 80px; font-size: 44px; font-weight: 700; color: var(--gold-l); }
+.s2 .bubble {
+  top: 760px; left: 80px; right: 160px; background: var(--cream); color: var(--night);
+  border-radius: 40px; padding: 44px 48px; font-size: 52px; font-weight: 800; line-height: 1.4;
+}
+.s2 .bubble::after {
+  content: ""; position: absolute; left: 90px; bottom: -44px;
+  border: 24px solid transparent; border-top: 26px solid var(--cream); border-left: 24px solid var(--cream);
+}
+.s2 .hint { bottom: 150px; left: 80px; font-size: 40px; font-weight: 700; }
+.s2 .hint b { color: var(--gold-l); font-size: 56px; }
+
+/* 03 お店 */
+.s3 .photo { top: 0; left: 0; width: 1080px; height: 760px; background: url(assets/night_h.jpg) center 40%/cover; }
+.s3 .fade { top: 560px; left: 0; width: 1080px; height: 200px; background: linear-gradient(180deg, rgba(21,16,13,0), var(--night)); }
+.s3 .no { top: 700px; left: 64px; font-size: 40px; }
+.s3 .shop { top: 760px; left: 64px; font-size: 38px; font-weight: 700; color: var(--gold-l); }
+.s3 .name { top: 812px; left: 60px; font-size: 128px; }
+.s3 .marks { top: 1010px; left: 64px; right: 64px; }
+.s3 .marks p { font-size: 32px; font-weight: 700; color: var(--gold-l); margin-bottom: 18px; letter-spacing: .1em; }
+.s3 .chips { display: flex; gap: 18px; flex-wrap: wrap; }
+.chip { border: 2px solid var(--gold); border-radius: 50px; padding: 12px 28px; font-size: 34px; font-weight: 700; }
+.chip.fill { background: var(--red); }
+
+/* 04 バスケット */
+.s4 .photo { top: 0; left: 0; width: 1080px; height: 1350px; background: url(assets/basket2.jpg) center 30%/cover; }
+.s4 .shade { background: linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 55%, rgba(25,6,6,.9) 72%, rgba(25,6,6,.97) 100%); }
+.s4 .lim { bottom: 620px; left: 64px; background: var(--gold); color: var(--deep); font-size: 32px; font-weight: 900; padding: 8px 22px; letter-spacing: .1em; }
+.s4 .name { bottom: 330px; left: 60px; font-size: 104px; }
+.s4 .price { bottom: 320px; right: 64px; font-size: 96px; font-weight: 900; color: var(--gold-l); }
+.s4 .price small { font-size: 44px; }
+.s4 .items { bottom: 160px; left: 64px; right: 64px; display: flex; gap: 16px; }
+.s4 .items .chip { font-size: 32px; background: rgba(179,18,31,.85); }
+.s4 .note { bottom: 64px; left: 64px; font-size: 30px; }
+
+/* 05 ぐるぐる */
+.s5 { background: radial-gradient(circle at 50% 42%, #9E1420 0%, var(--deep) 45%, #3A070B 100%); }
+.s5 .label { top: 190px; left: 0; right: 0; text-align: center; font-size: 44px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; }
+.s5 .name { top: 260px; left: 0; right: 0; text-align: center; font-size: 104px; }
+.s5 svg { position: absolute; top: 420px; left: 290px; }
+.s5 .big { top: 520px; left: 0; right: 0; text-align: center; font-family: "Sans"; font-weight: 900; font-size: 230px; line-height: 1; color: var(--cream); text-shadow: 0 8px 30px rgba(0,0,0,.5); }
+.s5 .big small { font-size: 110px; }
+.s5 .spec { top: 790px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 700; }
+.s5 .price { top: 900px; left: 0; right: 0; text-align: center; font-size: 110px; font-weight: 900; color: var(--gold-l); }
+.s5 .price small { font-size: 52px; }
+.s5 .tip { top: 1080px; left: 140px; right: 140px; text-align: center; font-size: 40px; font-weight: 700; border-top: 2px solid var(--gold); padding-top: 34px; }
+
+/* 06 ドリンク */
+.s6 .bg { background-image: url(assets/night_v2.jpg); filter: blur(14px) brightness(.35); transform: scale(1.1); }
+.s6 .head { top: 210px; left: 80px; font-size: 84px; line-height: 1.3; }
+.s6 .card { top: 480px; left: 80px; right: 80px; background: rgba(255,246,230,.96); color: var(--night); border: 4px solid var(--gold); padding: 30px 56px; }
+.s6 .row { display: flex; justify-content: space-between; align-items: baseline; padding: 30px 0; border-bottom: 2px dashed #C9A86A; }
+.s6 .row:last-child { border-bottom: none; }
+.s6 .row .n { font-size: 50px; font-weight: 800; }
+.s6 .row .n small { display: block; font-size: 28px; font-weight: 500; color: #6b5a48; margin-top: 4px; }
+.s6 .row .p { font-size: 58px; font-weight: 900; color: var(--red); }
+.s6 .more { top: 1130px; left: 80px; font-size: 34px; font-weight: 700; color: var(--gold-l); }
+
+/* 07 行列 */
+.s7 .photo { top: 0; left: 0; width: 1080px; height: 1350px; background: url(assets/queue.jpg) center 80%/cover; }
+.s7 .shade { background: linear-gradient(180deg, rgba(12,6,6,.95) 0%, rgba(12,6,6,.85) 28%, rgba(0,0,0,0) 48%, rgba(0,0,0,0) 85%, rgba(0,0,0,.5) 100%); }
+.s7 .big { top: 150px; left: 64px; font-size: 120px; }
+.s7 .sub { top: 310px; left: 68px; font-size: 48px; font-weight: 800; color: var(--gold-l); }
+.s7 .note { top: 390px; left: 68px; font-size: 34px; font-weight: 500; }
+
+/* 08 楽しみ方 */
+.s8 { background: var(--cream); color: var(--night); }
+.s8 .band { background: var(--red); }
+.s8 .page { color: var(--red); }
+.s8 .head { top: 190px; left: 80px; font-size: 80px; color: var(--deep); line-height: 1.3; }
+.s8 .combo { left: 80px; right: 80px; height: 236px; border: 3px solid var(--red); background: #fff; display: flex; align-items: center; padding: 0 44px; gap: 40px; }
+.s8 .combo .num { font-family: "Serif"; font-style: italic; font-size: 92px; color: var(--red); width: 90px; }
+.s8 .combo .who { font-size: 34px; font-weight: 900; color: #fff; background: var(--green); display: inline-block; padding: 4px 18px; margin-bottom: 12px; }
+.s8 .combo .what { font-size: 48px; font-weight: 800; line-height: 1.35; }
+.s8 .combo .what span { color: var(--red); }
+.s8 .next { background: var(--red); color: var(--cream); }
+
+/* 09 CTA */
+.s9 .bg { background-image: url(assets/night_v.jpg); background-position: center 60%; filter: brightness(.55); }
+.s9 .shade { background: linear-gradient(180deg, rgba(10,6,4,.85) 0%, rgba(10,6,4,.35) 40%, rgba(10,6,4,.6) 60%, rgba(10,6,4,.95) 100%); }
+.s9 .top { top: 150px; left: 0; right: 0; text-align: center; font-size: 50px; }
+.s9 .save { top: 240px; left: 0; right: 0; text-align: center; font-size: 96px; line-height: 1.35; }
+.s9 .save b { color: var(--gold-l); font-size: 150px; }
+.s9 .info { bottom: 110px; left: 80px; right: 80px; background: rgba(179,18,31,.92); border: 3px solid var(--gold); padding: 40px 48px; }
+.s9 .info .ttl { font-size: 36px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; margin-bottom: 18px; }
+.s9 .info p { font-size: 38px; font-weight: 700; line-height: 1.7; }
+</style>
+</head>
+<body>
+
+<!-- 01 表紙 -->
+<section class="slide s1" id="s1">
+  <div class="bg" style="background-image:url(assets/basket1.jpg); background-position: center 40%;"></div>
+  <div class="shade"></div>
+  <div class="abs en top">Christmas Market Night</div>
+  <div class="abs tag">保存版</div>
+  <div class="abs badge"><b>12/25</b><span>まで</span></div>
+  <div class="abs mincho t1">中之島の夜に</div>
+  <div class="abs mincho t2">赤いバスケット</div>
+  <div class="abs line"></div>
+  <div class="abs catch">光のマルシェ 10番 おちょぼさん</div>
+</section>
+
+<!-- 02 共感 -->
+<section class="slide s2" id="s2">
+  <div class="bg" style="background-image:url(assets/night_v.jpg)"></div>
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">02 / 09</div>
+  <div class="abs mincho q">寒い夜のマルシェ、<br>何食べよう？</div>
+  <div class="abs sub">お店が多くて、決められない。</div>
+  <div class="abs bubble">並ぶなら、<br>ハズレたくない…</div>
+  <div class="abs hint">答えは <b>10番</b> にあります</div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 03 お店 -->
+<section class="slide s3" id="s3">
+  <div class="abs photo"></div>
+  <div class="abs fade"></div>
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">03 / 09</div>
+  <div class="abs en no">Shop No.10</div>
+  <div class="abs shop">ホットドリンクとソーセージのお店</div>
+  <div class="abs mincho name">おちょぼさん</div>
+  <div class="abs marks">
+    <p>目印はこの3つ</p>
+    <div class="chips">
+      <span class="chip fill">赤いじゅうたん</span>
+      <span class="chip fill">サンタのパラシュート</span>
+      <span class="chip fill">「10」の看板</span>
+    </div>
+  </div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 04 バスケット -->
+<section class="slide s4" id="s4">
+  <div class="abs photo"></div>
+  <div class="shade"></div>
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">04 / 09</div>
+  <div class="abs lim">Christmas限定</div>
+  <div class="abs mincho name">クリスマス<br>バスケット</div>
+  <div class="abs price">2,500<small>円</small></div>
+  <div class="abs items">
+    <span class="chip">ソーセージ3種</span>
+    <span class="chip">フライドチキン</span>
+    <span class="chip">ポテト</span>
+  </div>
+  <div class="abs note">サンタのカップごと、持ち歩ける。</div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 05 ぐるぐるソーセージ -->
+<section class="slide s5" id="s5">
+  <span class="snow" style="top:120px;left:90px">❄</span>
+  <span class="snow" style="top:1150px;right:110px">❄</span>
+  <span class="snow" style="top:700px;left:60px;font-size:28px">❄</span>
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">05 / 09</div>
+  <div class="abs label">BIGサイズ！</div>
+  <div class="abs mincho name">ぐるぐるソーセージ</div>
+  <div class="abs big">60<small>cm</small></div>
+  <div class="abs spec">長さ60cm ・ 150g</div>
+  <div class="abs price">1,500<small>円</small></div>
+  <div class="abs tip">ひとりで食べるより、<br>2人でちぎって分けるのがちょうどいい。</div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 06 ドリンク -->
+<section class="slide s6" id="s6">
+  <div class="bg"></div>
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">06 / 09</div>
+  <div class="abs mincho head">冷えた手に、<br>あったかい1杯。</div>
+  <div class="abs card">
+    <div class="row"><div class="n">ホットチョコレート</div><div class="p">800円</div></div>
+    <div class="row"><div class="n">グリューワイン<small>赤・白</small></div><div class="p">700円</div></div>
+    <div class="row"><div class="n">生ビール</div><div class="p">600円</div></div>
+  </div>
+  <div class="abs more">ビアカクテル・スパークリングワインも</div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 07 行列 -->
+<section class="slide s7" id="s7">
+  <div class="abs photo"></div>
+  <div class="shade"></div>
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">07 / 09</div>
+  <div class="abs mincho big">夜は、この行列。</div>
+  <div class="abs sub">早めの時間がおすすめです</div>
+  <div class="abs note">あたたかい格好で来てくださいね</div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 08 楽しみ方 -->
+<section class="slide s8" id="s8">
+  <div class="band">光のマルシェ 10番</div>
+  <div class="page">08 / 09</div>
+  <div class="abs mincho head">迷ったら、<br>この組み合わせ。</div>
+  <div class="abs combo" style="top:430px">
+    <div class="num">1</div>
+    <div><div class="who">2人で</div><div class="what">クリスマスバスケット<br><span>＋</span> グリューワイン</div></div>
+  </div>
+  <div class="abs combo" style="top:690px">
+    <div class="num">2</div>
+    <div><div class="who">写真を撮るなら</div><div class="what">ぐるぐるソーセージ<br><span>＋</span> ホットチョコレート</div></div>
+  </div>
+  <div class="abs combo" style="top:950px">
+    <div class="num">3</div>
+    <div><div class="who">仕事帰りに</div><div class="what">ソーセージ盛り<br><span>＋</span> 生ビール</div></div>
+  </div>
+  <div class="next">NEXT →</div>
+</section>
+
+<!-- 09 CTA -->
+<section class="slide s9" id="s9">
+  <div class="bg"></div>
+  <div class="shade"></div>
+  <div class="abs en top">See you at No.10</div>
+  <div class="abs mincho save">保存して、<br>当日 <b>10番</b> を<br>探してね</div>
+  <div class="abs info">
+    <div class="ttl">光のマルシェ（中之島）</div>
+    <p>16:00〜22:00 ／ 12月25日（金）まで<br>京阪 なにわ橋駅すぐ</p>
+  </div>
+</section>
+
+</body>
+</html>
