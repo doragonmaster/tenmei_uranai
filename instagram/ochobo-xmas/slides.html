@@ -108,9 +108,17 @@ body { background: #333; font-family: "Sans", sans-serif; }
 
 /* 05 ぐるぐる */
 .s5 { background: radial-gradient(circle at 50% 80%, #9E1420 0%, var(--deep) 50%, #3A070B 100%); }
-.s5 .photo { top: 0; left: 0; width: 1080px; height: 700px; background: url(assets/gurugru.jpg) center/cover; }
-.s5 .fade { top: 520px; left: 0; width: 1080px; height: 180px; background: linear-gradient(180deg, rgba(122,12,20,0), #861019); }
-.s5 .img { top: 650px; right: 40px; font-size: 22px; color: rgba(255,246,230,.75); }
+.s5 .stage { top: 0; left: 0; width: 1080px; height: 680px; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 50%, #FFF4E0 0%, #FBD9C8 30%, #E2505C 68%, #A3101C 100%); border-bottom: 5px solid var(--gold); }
+.s5 .bokeh { position: absolute; border-radius: 50%; filter: blur(6px); }
+.s5 .flake { position: absolute; color: rgba(255,255,255,.8); }
+.s5 .halo { position: absolute; left: 220px; top: 80px; width: 640px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,.7) 0%, rgba(255,255,255,0) 65%); }
+.s5 .bowl { position: absolute; left: 50%; top: 30px; height: 640px; transform: translateX(-50%);
+  filter: drop-shadow(0 16px 22px rgba(90,10,20,.35)); }
+.s5 .ribbon { position: absolute; right: 60px; top: 300px; background: var(--cream); color: var(--red);
+  font-weight: 900; font-size: 32px; padding: 12px 24px; border-radius: 40px; transform: rotate(6deg); box-shadow: 0 6px 16px rgba(0,0,0,.3); }
+.s5 .img { top: 630px; right: 30px; font-size: 22px; color: var(--deep); font-weight: 700; }
 .s5 .label { top: 700px; left: 0; right: 0; text-align: center; font-size: 40px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; }
 .s5 .name { top: 760px; left: 0; right: 0; text-align: center; font-size: 96px; }
 .s5 .spec { top: 900px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 800; }
@@ -240,11 +248,33 @@ body { background: #333; font-family: "Sans", sans-serif; }
 
 <!-- 05 ぐるぐるソーセージ -->
 <section class="slide s5" id="s5">
-  <div class="abs photo"></div>
-  <div class="abs fade"></div>
+  <div class="abs stage">
+    <span class="bokeh" style="left:933px;top:442px;width:46px;height:46px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:1028px;top:467px;width:69px;height:69px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:65px;top:385px;width:23px;height:23px;background:rgba(255,240,200,.45)"></span>
+    <span class="bokeh" style="left:302px;top:-5px;width:59px;height:59px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:101px;top:16px;width:22px;height:22px;background:rgba(255,214,120,.55)"></span>
+    <span class="bokeh" style="left:41px;top:455px;width:33px;height:33px;background:rgba(255,240,200,.45)"></span>
+    <span class="bokeh" style="left:154px;top:448px;width:18px;height:18px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:40px;top:51px;width:36px;height:36px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:201px;top:390px;width:67px;height:67px;background:rgba(255,214,120,.55)"></span>
+    <span class="bokeh" style="left:-19px;top:198px;width:19px;height:19px;background:rgba(255,214,120,.55)"></span>
+    <span class="bokeh" style="left:942px;top:364px;width:21px;height:21px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:839px;top:54px;width:43px;height:43px;background:rgba(255,170,120,.35)"></span>
+    <span class="bokeh" style="left:158px;top:298px;width:39px;height:39px;background:rgba(255,240,200,.45)"></span>
+    <span class="flake" style="left:216px;top:21px;font-size:23px">❄</span>
+    <span class="flake" style="left:962px;top:508px;font-size:27px">❄</span>
+    <span class="flake" style="left:871px;top:227px;font-size:22px">❄</span>
+    <span class="flake" style="left:215px;top:53px;font-size:26px">❄</span>
+    <span class="flake" style="left:29px;top:346px;font-size:31px">❄</span>
+    <span class="flake" style="left:194px;top:223px;font-size:40px">❄</span>
+    <div class="halo"></div>
+    <img class="bowl" src="assets/guru_cut.png">
+    <div class="ribbon">ぐるぐる60cm！</div>
+  </div>
   <div class="band">光のマルシェ 10番</div>
   <div class="page">05 / 09</div>
-  <div class="abs img">※写真はイメージです</div>
+  <div class="abs img">※撮影用の盛り合わせです</div>
   <div class="abs label">BIGサイズ！</div>
   <div class="abs mincho name">ぐるぐるソーセージ</div>
   <div class="abs spec">長さ <b>60</b>cm ・ 150g</div>
