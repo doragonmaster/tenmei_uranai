@@ -107,25 +107,26 @@ body { background: #333; font-family: "Sans", sans-serif; }
 .s4 .note { bottom: 64px; left: 64px; font-size: 30px; }
 
 /* 05 ぐるぐる */
+.s5 .page { background: rgba(122,12,20,.9); padding: 2px 18px; border-radius: 24px; z-index: 2; }
 .s5 { background: radial-gradient(circle at 50% 80%, #9E1420 0%, var(--deep) 50%, #3A070B 100%); }
-.s5 .stage { top: 0; left: 0; width: 1080px; height: 680px; overflow: hidden;
+.s5 .stage { top: 0; left: 0; width: 1080px; height: 780px; overflow: hidden;
   background: radial-gradient(ellipse at 50% 50%, #FFF4E0 0%, #FBD9C8 30%, #E2505C 68%, #A3101C 100%); border-bottom: 5px solid var(--gold); }
 .s5 .bokeh { position: absolute; border-radius: 50%; filter: blur(6px); }
 .s5 .flake { position: absolute; color: rgba(255,255,255,.8); }
 .s5 .halo { position: absolute; left: 220px; top: 80px; width: 640px; height: 600px; border-radius: 50%;
   background: radial-gradient(circle, rgba(255,255,255,.7) 0%, rgba(255,255,255,0) 65%); }
-.s5 .bowl { position: absolute; left: 50%; top: 30px; height: 640px; transform: translateX(-50%);
+.s5 .bowl { position: absolute; left: 50%; top: -400px; height: 1190px; transform: translateX(calc(-50% + 64px));
   filter: drop-shadow(0 16px 22px rgba(90,10,20,.35)); }
-.s5 .ribbon { position: absolute; right: 60px; top: 300px; background: var(--cream); color: var(--red);
-  font-weight: 900; font-size: 32px; padding: 12px 24px; border-radius: 40px; transform: rotate(6deg); box-shadow: 0 6px 16px rgba(0,0,0,.3); }
-.s5 .img { top: 630px; right: 30px; font-size: 22px; color: var(--deep); font-weight: 700; }
-.s5 .label { top: 700px; left: 0; right: 0; text-align: center; font-size: 40px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; }
-.s5 .name { top: 760px; left: 0; right: 0; text-align: center; font-size: 96px; }
-.s5 .spec { top: 900px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 800; }
-.s5 .spec b { font-size: 84px; color: var(--cream); }
-.s5 .price { top: 1000px; left: 0; right: 0; text-align: center; font-size: 100px; font-weight: 900; color: var(--gold-l); }
+.s5 .ribbon { position: absolute; left: 46px; top: 150px; background: var(--cream); color: var(--red);
+  font-weight: 900; font-size: 32px; padding: 12px 24px; border-radius: 40px; transform: rotate(-6deg); box-shadow: 0 6px 16px rgba(0,0,0,.3); }
+.s5 .img { top: 740px; right: 30px; font-size: 22px; color: var(--deep); font-weight: 700; }
+.s5 .label { top: 800px; left: 0; right: 0; text-align: center; font-size: 36px; font-weight: 900; color: var(--gold-l); letter-spacing: .1em; }
+.s5 .name { top: 850px; left: 0; right: 0; text-align: center; font-size: 88px; }
+.s5 .spec { top: 980px; left: 0; right: 0; text-align: center; font-size: 42px; font-weight: 800; }
+.s5 .spec b { font-size: 76px; color: var(--cream); }
+.s5 .price { top: 1060px; left: 0; right: 0; text-align: center; font-size: 92px; font-weight: 900; color: var(--gold-l); }
 .s5 .price small { font-size: 48px; }
-.s5 .tip { top: 1150px; left: 160px; right: 160px; text-align: center; font-size: 34px; font-weight: 700; border-top: 2px solid var(--gold); padding-top: 22px; line-height: 1.5; }
+.s5 .tip { top: 1200px; left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 700; }
 
 /* 06 ドリンク */
 .s6 .stage { top: 0; left: 0; width: 1080px; height: 660px; overflow: hidden;
@@ -279,7 +280,7 @@ body { background: #333; font-family: "Sans", sans-serif; }
   <div class="abs mincho name">ぐるぐるソーセージ</div>
   <div class="abs spec">長さ <b>60</b>cm ・ 150g</div>
   <div class="abs price">1,500<small>円</small></div>
-  <div class="abs tip">ひとりで食べるより、<br>2人でちぎって分けるのがちょうどいい。</div>
+  <div class="abs tip">2人でちぎって分けるのがちょうどいい。</div>
   <div class="next">NEXT →</div>
 </section>
 
