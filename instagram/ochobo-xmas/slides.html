@@ -120,15 +120,17 @@ body { background: #333; font-family: "Sans", sans-serif; }
 .s5 .tip { top: 1150px; left: 160px; right: 160px; text-align: center; font-size: 34px; font-weight: 700; border-top: 2px solid var(--gold); padding-top: 22px; line-height: 1.5; }
 
 /* 06 ドリンク */
-.s6 .bg { background-image: url(assets/night_v2.jpg); filter: blur(14px) brightness(.35); transform: scale(1.1); }
-.s6 .head { top: 210px; left: 80px; font-size: 84px; line-height: 1.3; }
-.s6 .card { top: 480px; left: 80px; right: 80px; background: rgba(255,246,230,.96); color: var(--night); border: 4px solid var(--gold); padding: 30px 56px; }
-.s6 .row { display: flex; justify-content: space-between; align-items: baseline; padding: 30px 0; border-bottom: 2px dashed #C9A86A; }
+.s6 .photo { top: 0; left: 0; width: 1080px; height: 640px; background: url(assets/hotchoco.jpg) center/cover; }
+.s6 .fade { top: 480px; left: 0; width: 1080px; height: 160px; background: linear-gradient(180deg, rgba(21,16,13,0), var(--night)); }
+.s6 .cap { top: 590px; right: 40px; font-size: 24px; color: rgba(255,246,230,.85); }
+.s6 .head { top: 650px; left: 80px; font-size: 68px; line-height: 1.3; }
+.s6 .card { top: 770px; left: 80px; right: 80px; background: rgba(255,246,230,.97); color: var(--night); border: 4px solid var(--gold); padding: 14px 52px; }
+.s6 .row { display: flex; justify-content: space-between; align-items: baseline; padding: 22px 0; border-bottom: 2px dashed #C9A86A; }
 .s6 .row:last-child { border-bottom: none; }
-.s6 .row .n { font-size: 50px; font-weight: 800; }
-.s6 .row .n small { display: block; font-size: 28px; font-weight: 500; color: #6b5a48; margin-top: 4px; }
-.s6 .row .p { font-size: 58px; font-weight: 900; color: var(--red); }
-.s6 .more { top: 1130px; left: 80px; font-size: 34px; font-weight: 700; color: var(--gold-l); }
+.s6 .row .n { font-size: 46px; font-weight: 800; }
+.s6 .row .n small { font-size: 28px; font-weight: 500; color: #6b5a48; margin-left: 12px; }
+.s6 .row .p { font-size: 54px; font-weight: 900; color: var(--red); }
+.s6 .more { top: 1200px; left: 80px; font-size: 32px; font-weight: 700; color: var(--gold-l); }
 
 /* 07 行列 */
 .s7 .photo { top: 0; left: 0; width: 1080px; height: 1350px; background: url(assets/queue.jpg) center 80%/cover; }
@@ -242,10 +244,12 @@ body { background: #333; font-family: "Sans", sans-serif; }
 
 <!-- 06 ドリンク -->
 <section class="slide s6" id="s6">
-  <div class="bg"></div>
+  <div class="abs photo"></div>
+  <div class="abs fade"></div>
   <div class="band">光のマルシェ 10番</div>
   <div class="page">06 / 09</div>
-  <div class="abs mincho head">冷えた手に、<br>あったかい1杯。</div>
+  <div class="abs cap">写真：ホットチョコレート</div>
+  <div class="abs mincho head">冷えた手に、あったかい1杯。</div>
   <div class="abs card">
     <div class="row"><div class="n">ホットチョコレート</div><div class="p">800円</div></div>
     <div class="row"><div class="n">グリューワイン<small>赤・白</small></div><div class="p">700円</div></div>
