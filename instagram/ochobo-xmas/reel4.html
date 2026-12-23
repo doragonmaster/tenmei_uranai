@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Maru"; src: url("fonts/ZenMaru-Black.ttf"); font-weight: 900; }
+@font-face { font-family: "MaruB"; src: url("fonts/ZenMaru-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Serif"; src: url("fonts/PlayfairItalic.ttf"); font-style: italic; font-weight: 400 900; }
+:root { --red: #D8283A; --deep: #8E1020; --pink: #FF8FA8; --pinkl: #FFE3EA; --cream: #FFF8EE; --gold: #E8B850; --green: #2E8B57; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: "Maru", sans-serif; }
+.f { width: 1080px; height: 1920px; position: relative; overflow: hidden; margin-bottom: 20px; }
+.abs { position: absolute; }
+/* シール風の文字：白いふちどり */
+.stk { font-family: "Maru"; font-weight: 900; color: var(--red); paint-order: stroke fill;
+  -webkit-text-stroke: 22px #fff; text-shadow: 0 10px 24px rgba(0,0,0,.35); letter-spacing: .02em; }
+.stk.w { color: #fff; -webkit-text-stroke: 22px var(--red); }
+.stk.g { color: var(--green); }
+.pill { display: inline-block; font-family: "Maru"; font-weight: 900; border-radius: 80px; padding: 16px 44px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.3); }
+.pill.red { background: var(--red); color: #fff; border: 6px solid #fff; }
+.pill.cream { background: var(--cream); color: var(--red); border: 6px solid var(--red); }
+.tag { position: absolute; top: 170px; left: 60px; background: #fff; color: var(--red); font-family: "Maru"; font-size: 38px;
+  padding: 12px 30px; border-radius: 60px; border: 5px solid var(--red); box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+.tag::before { content: "🎄 "; }
+.deco { position: absolute; font-size: 80px; filter: drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
+.c { left: 0; right: 0; text-align: center; }
+.cute-bg { background:
+  radial-gradient(circle at 20% 15%, rgba(255,255,255,.55) 0 14px, transparent 15px) 0 0/180px 180px,
+  radial-gradient(circle at 70% 60%, rgba(255,255,255,.45) 0 10px, transparent 11px) 0 0/180px 180px,
+  radial-gradient(ellipse at 50% 40%, #FFF3E6 0%, #FFD4DC 45%, #FF9AAE 100%); }
+.halo { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.9) 0%, rgba(255,255,255,0) 65%); }
+</style>
+</head>
+<body>
+
+<!-- にぎわい写真（透過） -->
+<section class="f" id="o8">
+  <div class="abs stk c" style="top:250px;font-size:112px;line-height:1.18">夜は こんなに<br>にぎわってます！</div>
+  <div class="abs c" style="top:1420px"><span class="pill red" style="font-size:52px">あったまりに 来てね ♡</span></div>
+  <span class="deco" style="left:50px;top:200px">✨</span>
+  <span class="deco" style="right:50px;top:420px">🎄</span>
+</section>
+
+</body>
+</html>
