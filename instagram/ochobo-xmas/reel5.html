@@ -32,15 +32,13 @@ body { background: transparent; font-family: "Maru", sans-serif; }
 .halo { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.9) 0%, rgba(255,255,255,0) 65%); }
 
 .eve { background:
-  radial-gradient(circle at 15% 20%, rgba(255,230,150,.9) 0 5px, transparent 6px) 0 0/160px 160px,
-  radial-gradient(circle at 65% 70%, rgba(255,255,255,.7) 0 4px, transparent 5px) 0 0/130px 130px,
-  radial-gradient(ellipse at 50% 35%, #2E7D52 0%, #145C3A 50%, #0B3A24 100%); }
-.gold { font-family: Serif; font-style: italic; color: #F7D774; text-shadow: 0 4px 0 #8E6A12, 0 10px 24px rgba(0,0,0,.4); }
-.ribbon { position:absolute; left:0; right:0; height:70px; background: repeating-linear-gradient(45deg,#D8283A 0 34px,#fff 34px 68px); opacity:.95; }
-.pol { position:absolute; background:#fff; padding:22px 22px 90px; box-shadow:0 18px 36px rgba(0,0,0,.45); }
-.pol .ph { width:100%; height:100%; background-size:cover; background-position:center; }
-.pol .cap { position:absolute; left:0; right:0; bottom:16px; text-align:center; font-family:Maru; font-size:44px; color:var(--red); }
-.card { position:absolute; left:80px; top:520px; width:920px; height:920px; border:16px solid #fff; border-radius:56px; box-shadow:0 0 0 10px #D8283A, 0 24px 50px rgba(0,0,0,.5); }
+  radial-gradient(circle at 15% 20%, rgba(255,230,150,.95) 0 5px, transparent 6px) 0 0/160px 160px,
+  radial-gradient(circle at 65% 70%, rgba(255,255,255,.75) 0 4px, transparent 5px) 0 0/130px 130px,
+  radial-gradient(ellipse at 50% 38%, #F0435A 0%, #C8162B 48%, #7E0A18 100%); }
+.gold { font-family: Serif; font-style: italic; color: #FFE08A; text-shadow: 0 4px 0 #8E6A12, 0 10px 24px rgba(0,0,0,.4); }
+.ribbon { position:absolute; left:0; right:0; height:64px; background: repeating-linear-gradient(45deg,#F2C94C 0 32px,#fff 32px 64px); }
+.stk.d { color:#fff; -webkit-text-stroke:22px #6E0814; }
+.chip { display:inline-block; background:#fff; color:var(--red); font-family:Maru; font-size:44px; border-radius:50px; padding:10px 30px; margin:0 6px; border:5px solid var(--gold); box-shadow:0 6px 14px rgba(0,0,0,.3); }
 </style>
 </head>
 <body>
@@ -48,59 +46,62 @@ body { background: transparent; font-family: "Maru", sans-serif; }
 <!-- 1 フック（静止画） -->
 <section class="f eve" id="s1">
   <div class="ribbon" style="top:0"></div><div class="ribbon" style="bottom:0"></div>
-  <div class="abs gold c" style="top:250px;font-size:96px">Christmas Eve</div>
-  <div class="abs stk w c" style="top:400px;font-size:132px;line-height:1.2">今日は<br>クリスマスイブ</div>
-  <div class="abs c" style="top:770px;font-size:330px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45))">🎁</div>
-  <div class="abs c" style="top:1200px"><span class="pill cream" style="font-size:60px">おちょぼさんから プレゼント♡</span></div>
-  <div class="abs stk c" style="top:1340px;font-size:110px">中身は…？</div>
-  <span class="deco" style="left:70px;top:820px;font-size:100px">⭐</span>
-  <span class="deco" style="right:70px;top:960px;font-size:100px">🔔</span>
+  <div class="abs gold c" style="top:260px;font-size:100px">Christmas Eve</div>
+  <div class="abs stk d c" style="top:410px;font-size:136px;line-height:1.2">今日は<br>クリスマスイブ</div>
+  <div class="abs c" style="top:790px;font-size:320px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45))">🎁</div>
+  <div class="abs stk d c" style="top:1220px;font-size:112px;line-height:1.2">イブの ごちそう<br>これで決まり！</div>
+  <span class="deco" style="left:80px;top:840px;font-size:100px">⭐</span>
+  <span class="deco" style="right:80px;top:980px;font-size:100px">🔔</span>
 </section>
 
-<!-- 2 ぐるぐる背景（静止画） -->
-<section class="f eve" id="s2">
-  <div class="ribbon" style="top:0"></div><div class="ribbon" style="bottom:0"></div>
-</section>
-<!-- 2 ぐるぐる文字（透過） -->
+<!-- 2 バスケット写真（透過） -->
 <section class="f" id="o2">
-  <div class="card"></div>
-  <div class="abs gold c" style="top:170px;font-size:70px">ta-da!</div>
-  <div class="abs stk w c" style="top:270px;font-size:100px">ぐるぐる ソーセージ</div>
-  <div class="abs c" style="top:1480px"><span class="pill red" style="font-size:56px">ジュ〜♪ こんがり 60cm</span></div>
-  <span class="deco" style="left:30px;top:440px;font-size:110px">🎅</span><span class="deco" style="right:40px;top:440px;font-size:100px">🎉</span>
-  <span class="deco" style="right:30px;top:1360px;font-size:100px">✨</span>
+  <div class="tag">光のマルシェ 10番</div>
+  <div class="abs c" style="top:290px"><span class="pill red" style="font-size:50px">Christmas限定 🎄</span></div>
+  <div class="abs c" style="top:420px"><span class="chip">ソーセージ3種</span><span class="chip">チキン2個</span><span class="chip">ポテト</span></div>
+  <div class="abs stk w c" style="top:1150px;font-size:136px;line-height:1.15">クリスマス<br>バスケット</div>
+  <div class="abs c" style="top:1480px"><span class="pill cream" style="font-size:64px">2,500円〜</span></div>
+  <span class="deco" style="left:50px;top:1100px;font-size:100px">🎁</span>
 </section>
 
-<!-- 3 イブのごちそう（静止画） -->
+<!-- 3 ぐるぐる入り（静止画） -->
 <section class="f eve" id="s3">
   <div class="ribbon" style="top:0"></div><div class="ribbon" style="bottom:0"></div>
-  <div class="abs stk w c" style="top:190px;font-size:104px">イブの ごちそう</div>
-  <div class="pol" style="left:70px;top:420px;width:560px;height:680px;transform:rotate(-6deg)"><div class="ph" style="background-image:url(assets/basket1.jpg);background-position:center 40%"></div><div class="cap">バスケット 2,500円〜</div></div>
-  <div class="pol" style="right:60px;top:560px;width:440px;height:560px;transform:rotate(7deg)"><div class="ph" style="background-image:url(assets/hotchoco.jpg)"></div><div class="cap">ホットチョコ 800円</div></div>
-  <div class="pol" style="left:200px;top:1130px;width:700px;height:500px;transform:rotate(-2deg)"><div class="ph" style="background-image:url(assets/guru_eve.jpg)"></div><div class="cap">ぐるぐる 1,500円</div></div>
-  <span class="deco" style="right:90px;top:400px;font-size:100px">🎄</span>
-  <span class="deco" style="left:60px;top:1150px;font-size:90px">❄️</span>
-  </section>
+  <div class="halo" style="left:40px;top:330px;width:1000px;height:1000px"></div>
+  <div class="abs stk d c" style="top:180px;font-size:116px">バスケットに…</div>
+  <img src="assets/guru_cut_bowl.png" style="position:absolute;left:50%;top:420px;width:980px;transform:translateX(-50%) rotate(-3deg);filter:drop-shadow(0 26px 30px rgba(60,0,10,.5))">
+  <div class="abs stk c" style="top:1290px;font-size:120px;line-height:1.2">ぐるぐる入りも<br>あるよ♡</div>
+  <span class="deco" style="left:60px;top:420px;font-size:100px">✨</span>
+  <span class="deco" style="right:60px;top:1150px;font-size:100px">🎅</span>
+</section>
 
-<!-- 4 お店（透過） -->
+<!-- 4 ぐるぐる焼く（透過） -->
 <section class="f" id="o4">
+  <div class="tag">光のマルシェ 10番</div>
+  <div class="abs stk c" style="top:280px;font-size:130px;transform:rotate(-5deg)">ジュ〜ッ♪</div>
+  <div class="abs stk w c" style="top:1250px;font-size:104px;line-height:1.2">ひっくり返すと<br>こんがり格子♡</div>
+  <span class="deco" style="right:70px;top:250px">✨</span>
+</section>
+
+<!-- 6 お店（透過） -->
+<section class="f" id="o6">
   <div class="tag">光のマルシェ 10番</div>
   <div class="abs stk w c" style="top:1080px;font-size:124px;line-height:1.2">イブの夜も<br>待ってるね🎅</div>
   <div class="abs c" style="top:1420px"><span class="pill cream" style="font-size:50px">キラキラの10番が目印✨</span></div>
 </section>
 
-<!-- 5 エンド（静止画） -->
-<section class="f eve" id="s5">
+<!-- 7 エンド（静止画） -->
+<section class="f eve" id="s7">
   <div class="ribbon" style="top:0"></div><div class="ribbon" style="bottom:0"></div>
-  <div class="abs gold c" style="top:250px;font-size:112px;line-height:1.1">Merry<br>Christmas Eve</div>
-  <div class="abs c" style="top:560px"><span class="pill red" style="font-size:58px">明日 12/25（金）が 最終日！</span></div>
-  <div class="abs" style="left:100px;right:100px;top:740px;background:#fff;border:8px solid var(--red);border-radius:50px;padding:46px 50px;box-shadow:0 14px 30px rgba(0,0,0,.4);text-align:center">
+  <div class="abs gold c" style="top:240px;font-size:112px;line-height:1.1">Merry<br>Christmas Eve</div>
+  <div class="abs c" style="top:550px"><span class="pill cream" style="font-size:58px">明日 12/25（金）が 最終日！</span></div>
+  <div class="abs" style="left:100px;right:100px;top:730px;background:#fff;border:8px solid var(--gold);border-radius:50px;padding:46px 50px;box-shadow:0 14px 30px rgba(0,0,0,.4);text-align:center">
     <div style="font-size:76px;color:var(--red)">おちょぼさん</div>
     <div style="font-family:MaruB;font-size:44px;color:#5a2a2a;line-height:1.7;margin-top:10px">光のマルシェ（中之島）10番<br>16:00〜22:00<br>京阪 なにわ橋駅すぐ</div>
   </div>
-  <div class="abs stk c" style="top:1260px;font-size:104px">保存して<br>会いに来てね♡</div>
-  <span class="deco" style="left:70px;top:1150px;font-size:100px">🎄</span>
-  <span class="deco" style="right:70px;top:1180px;font-size:100px">🎁</span>
+  <div class="abs stk d c" style="top:1250px;font-size:104px;line-height:1.2">保存して<br>会いに来てね♡</div>
+  <span class="deco" style="left:70px;top:1140px;font-size:100px">🎄</span>
+  <span class="deco" style="right:70px;top:1170px;font-size:100px">🎁</span>
 </section>
 
 </body>
